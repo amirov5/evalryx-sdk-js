@@ -1,0 +1,53 @@
+{
+  "name": "@evalryx/sdk",
+  "version": "0.1.0",
+  "description": "Record the cost of every LLM call with Evalryx Spend, and ask whether a customer may make another",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "llm",
+    "cost",
+    "observability",
+    "anthropic",
+    "openai",
+    "evalryx"
+  ],
+  "homepage": "https://evalryx.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amirov5/evalryx-sdk-js.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm format:check && pnpm typecheck && pnpm test && pnpm build",
+    "prepublishOnly": "pnpm check"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "prettier": "3.9.10",
+    "typescript": "5.9.3",
+    "vitest": "5.0.5"
+  },
+  "packageManager": "pnpm@12.15.0"
+}
