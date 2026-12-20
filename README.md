@@ -1,7 +1,7 @@
 # Evalryx SDK for TypeScript and JavaScript
 
 Record what every LLM call costs with [Evalryx](https://evalryx.com) Spend, per customer and feature,
-and ask before a call whether a customer is within budget. Node 18+, Bun, Deno and edge runtimes
+and ask before a call whether a customer is within budget. Node 20+, Bun, Deno and edge runtimes
 with `fetch`. Apache-2.0.
 
 ```bash
